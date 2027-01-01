@@ -1350,7 +1350,7 @@
     </div>
 
     <div class="inner compact home-bio">
-      <p>I am a research-engineer, with dual affiliation to MBZUAI and RIKEN Center for Advanced Intelligence Project, Japan. </p>
+      <p>I am a research engineer, with dual affiliation to MBZUAI and RIKEN Center for Advanced Intelligence Project, Japan. </p>
       <p>I earned my degrees at <a href="https://www.nyu.edu/academics/schools-and-colleges.html" target="_blank" rel="noopener noreferrer">
         <span class="accent-word"><b>New York University</b></span></a> (BSc) 
         and <a href="https://mbzuai.ac.ae/research-department/machine-learning-department/" target="_blank" rel="noopener noreferrer">MBZUAI (MSc)</a>. </p>
@@ -1435,57 +1435,90 @@
         <a href="https://scholar.google.com/citations?user=wtjOZ9UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
           <span class="gold-text">Google Scholar</span> <img src="social_icons/scholar_logo_gold.webp" alt="" class="publication-scholar-logo"></a>.
       </p>
-      <div class="publication-list"> 
+      <div class="publication-list">  
 
-        <a class="publication-item" href="https://arxiv.org/abs/2605.02442" target="_blank" rel="noopener noreferrer">
-          <p class="publication-meta">2026 </p>
+        <a class="publication-item" href="https://arxiv.org/abs/2611.27607" target="_blank" rel="noopener noreferrer">
+          <p class="publication-meta">2026 · Preprint</p>
           <h2 class="publication-title">
             <span class="publication-title-text">
-              Measuring AI Reasoning: A Guide for Researchers
+              Tasklets: A Unit-Test Benchmark for Language Model Architectures
             </span>
           </h2>
-          <p class="publication-authors">Munachiso Samuel Nwadike, Zangir Iklassov, Kareem Ali, Rifo Genadi, Kentaro Inui</p>
+          <p class="publication-authors">
+            <strong>Munachiso Samuel Nwadike</strong>*, Zayd M. K. Zuhri*, Kentaro Inui, Alham Fikri Aji
+            (*equal contribution)
+          </p>
           <p class="publication-summary">
-            A guide to evaluating reasoning as an adaptive, multi-step search, placing emphasis on process evidence rather than final-answer accuracy alone. It sought to bridge the gap between theoretical proofs regarding the computational expressivity of chain-of-thought, and research practice.
+            We introduced Tasklets, a benchmark for evaluating the computational capabilities of language model sequence-mixing layers. 
+            To provide researchers with an empirical means of unit testing the computational limitations of such layers, 
+            we drew our 16 tasks exclusively from papers that introduced key sequence architectures. 
+            Our experiments with 24 architectures revealed distinct computational trade-offs across five families, 
+            namely softmax attention, diagonal linear RNNs, delta-rule linear RNNs, nonlinear RNNs, and hybrids. 
+            With a common baseline for each task, researchers can now better and more uniformly test whether a 
+            new layer improves recall while preserving its ability to manipulate sequences and track state.
           </p>
         </a>
 
-        <a class="publication-item" data-url="https://aclanthology.org/2025.acl-long.1232/" target="_blank" rel="noopener noreferrer">
+        <a class="publication-item" href="https://arxiv.org/abs/2610.25464" target="_blank" rel="noopener noreferrer">
+          <p class="publication-meta">2026 · Preprint</p>
+          <h2 class="publication-title">
+            <span class="publication-title-text">
+              ChainSearch: A Synthetic Task for Chain-of-Thought and a Study on Reasoning Correctness Directions
+            </span>
+          </h2>
+          <p class="publication-authors">
+            <strong>Munachiso Samuel Nwadike</strong>, Zayd M. K. Zuhri, Ali Mekky, Rifo Genadi,
+            Abzal Nurgazy, Alham Fikri Aji, Zangir Iklassov, Kentaro Inui
+          </p>
+          <p class="publication-summary">
+            Introduces ChainSearch, an arithmetic task that allows chain-of-thought reasoning traces to be studied on a smaller scale. 
+            We trained a 3-million-parameter transformer on an adaptation of a numbers game which has been played by humans for years. 
+            We generated the search traces using A* search guided by well-documented human heuristics. 
+            This setting also served as a counterexample regarding the causal nature of linear reasoning correctness signals.
+          </p>
+        </a>
+
+        <a class="publication-item" href="https://aclanthology.org/2025.acl-long.1232/" target="_blank" rel="noopener noreferrer">
           <p class="publication-meta">2025 · ACL Long Papers</p>
           <h2 class="publication-title">
             <span class="publication-title-text">
               RECALL: Library-Like Behavior in Language Models is Enhanced by Self-Referencing Causal Cycles
             </span>
           </h2>
-          <p class="publication-authors">Munachiso S. Nwadike, Zangir Iklassov, Toluwani Aremu, Tatsuya Hiraoka, Benjamin Heinzerling, Velibor Bojkovic, Hilal AlQuabeh, Martin Takáč, Kentaro Inui</p>
+          <p class="publication-authors"><strong>Munachiso Samuel Nwadike</strong>, Zangir Iklassov, Toluwani Aremu, Tatsuya Hiraoka, Benjamin Heinzerling, Velibor Bojkovic, Hilal AlQuabeh, Martin Takáč, Kentaro Inui</p>
           <p class="publication-summary">
-            Introduces self-referencing causal cycles as a mechanism that helps autoregressive language models retrieve information in reverse or non-standard directions. The paper connects this mechanism to the reversal curse and proposes ReCall as a two-step retrieval process.
+            Discovers <i>self-referencing causal cycles</i>. These data-level structures permit autoregressive language models to retrieve information in the reverse direction, 
+            mechanistically bypassing the directional consequences corollary to cross-entropy. 
+            The paper connects this mechanism to the reversal curse and proposes ReCall as a two-step retrieval process.
           </p>
         </a>
 
-        <a class="publication-item" data-url="https://aclanthology.org/2026.eacl-long.324/" target="_blank" rel="noopener noreferrer">
+        <a class="publication-item" href="https://aclanthology.org/2026.eacl-long.324/" target="_blank" rel="noopener noreferrer">
           <p class="publication-meta"> 2026 · EACL Long Papers</p>
           <h2 class="publication-title">
             <span class="publication-title-text">
               Sycophancy Hides Linearly in the Attention Heads
             </span>
           </h2>
-          <p class="publication-authors">Rifo Genadi, Munachiso S. Nwadike, Nurdaulet Mukhituly, Hilal AlQuabeh, Tatsuya Hiraoka, Kentaro Inui</p>
+          <p class="publication-authors">Rifo Genadi,	<strong>Munachiso Samuel Nwadike</strong>, Nurdaulet Mukhituly, Hilal AlQuabeh, Tatsuya Hiraoka, Kentaro Inui</p>
           <p class="publication-summary">
-            Finds that sycophancy-related signals are especially linearly accessible in attention-head activations. The work uses probing and steering to show that targeted attention-head interventions can reduce deference to incorrect user beliefs.
+             At the level of LM reliability and feature-level interpretability, I architected this study on sycophancy detection and mitigation. 
+             Sycophancy here means that a language model changes a correct answer to an incorrect one after 
+             the user expresses disagreement. We found that steering a few middle-layer attention heads reduced sycophancy.
           </p>
         </a>
 
-        <a class="publication-item" data-url="https://arxiv.org/abs/2502.16147" target="_blank" rel="noopener noreferrer">
+        <a class="publication-item" href="https://aclanthology.org/2026.findings-emnlp.1944.pdf" target="_blank" rel="noopener noreferrer">
           <p class="publication-meta">2026 · EMNLP Findings</p>
           <h2 class="publication-title">
             <span class="publication-title-text">
               Sparse Long Memory and Transition Bottlenecks Shape Positional Recall in Mamba Language Models
             </span>
           </h2>
-          <p class="publication-authors">Muhammad Cendekia Airlangga, Hilal AlQuabeh, Munachiso S Nwadike, Kentaro Inui</p>
+          <p class="publication-authors">Muhammad Cendekia Airlangga, Hilal AlQuabeh, <strong>Munachiso Samuel Nwadike</strong>, Kentaro Inui</p>
           <p class="publication-summary">
-            Finds that Mamba models preserve recent inputs in short-lived memory and selected early inputs in sparse long-memory channels. Middle items often fade from short-lived memory without entering the long-memory channels, creating a bottleneck that helps explain “lost-in-the-middle” behavior.
+            Finds that Mamba models preserve recent inputs in short-lived memory and selected early inputs in sparse long-memory channels. 
+            Middle items often fade from short-lived memory without entering the long-memory channels, creating a bottleneck that helps explain “lost-in-the-middle” behavior.
           </p>
         </a>           
 
